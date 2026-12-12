@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Collider
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1805105155
+    locked: 0
+  - name: Middle
+    uniqueID: 1446059061
+    locked: 0
+  - name: Tilemap
+    uniqueID: 3884904611
+    locked: 0
+  - name: Walls
+    uniqueID: 2037591467
+    locked: 0
+  - name: Lighting
+    uniqueID: 1441307189
+    locked: 0
+  - name: UI TK worldspc
+    uniqueID: 3376337791
+    locked: 0
+  - name: TextBG
+    uniqueID: 1574889013
+    locked: 0
+  - name: UI
+    uniqueID: 602361431
+    locked: 0
+  - name: Platform
+    uniqueID: 2201730505
+    locked: 0
+  - name: Player
+    uniqueID: 835740095
+    locked: 0
+  m_RenderingLayers:
+  - Default

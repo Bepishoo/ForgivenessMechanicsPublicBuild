@@ -1,0 +1,3 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Image source="project://database/Assets/CustomTextures/Down_Arrow_NOBG.png?fileID=2800000&amp;guid=a89d3021f18699545a6d5e8fb8f7f358&amp;type=3#Down_Arrow_NOBG" scale-mode="ScaleToFit" style="height: 1075px;"/>
+</ui:UXML>
